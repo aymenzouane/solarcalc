@@ -4,7 +4,7 @@
 
 **Preliminary design tool for residential solar photovoltaic installations**, written in Python.
 
-SolarCalc estimates a household's electricity demand, then sizes the solar panels, battery bank, inverter, charge controller and cables, and analyses the economics of the installation. It is a student engineering project (Master 1 Énergétique, USTHB, Algiers).
+SolarCalc estimates a household's electricity demand, then sizes the solar panels, battery bank, inverter, charge controller and cables, and analyses the economics of the installation. It is a personal engineering project by Aymen Zouane (Master 1 Énergétique, USTHB, Algiers).
 
 > ⚠️ SolarCalc gives a **preliminary sizing estimate**, not a verified electrical installation design. Every result depends on the assumptions listed in [`docs/hypotheses.md`](docs/hypotheses.md). A real installation must be checked against manufacturer datasheets and the applicable electrical standards.
 
@@ -123,6 +123,7 @@ See [`CHANGELOG.md`](CHANGELOG.md). Current version: **3.2.1**.
 
 **Aymen ZOUANE** — Master 1 Énergétique, USTHB (Algiers) · GitHub: [@aymenzouane](https://github.com/aymenzouane)
 
+I designed and developed this project myself, starting from my own earlier version.
 ## Licence
 
 MIT — see [`LICENSE`](LICENSE).
