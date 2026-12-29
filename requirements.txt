@@ -1,0 +1,2 @@
+# Needed only to run the tests (the program itself uses only the standard library)
+pytest>=7

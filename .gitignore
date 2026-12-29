@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+projet_solaire.json
+bilan_solaire.txt
+.venv/
+build/
+dist/
+*.egg-info/

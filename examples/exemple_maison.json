@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "parametres": {
+    "heures_soleil": 5,
+    "heures_soleil_ete": 7,
+    "heures_soleil_hiver": 4,
+    "puissance_panneau": 400,
+    "surface_panneau": 2.0,
+    "rendement": 0.8,
+    "tension_batterie": 12,
+    "capacite_batterie": 200,
+    "decharge_max": 0.5,
+    "rendement_batterie": 0.9,
+    "tension_systeme": 24,
+    "marge_onduleur": 1.25,
+    "facteur_demarrage": 3,
+    "marge_regulateur": 1.25,
+    "facteur_froid": 1.15,
+    "chute_tension_max": 3,
+    "latitude": 36.7,
+    "degradation_annuelle": 0.5
+  },
+  "appareils": [
+    {
+      "nom": "Réfrigérateur",
+      "puissance": 150.0,
+      "heures": 10.0,
+      "quantite": 1,
+      "moteur": true
+    },
+    {
+      "nom": "Lampe LED",
+      "puissance": 10.0,
+      "heures": 6.0,
+      "quantite": 8,
+      "moteur": false
+    },
+    {
+      "nom": "Télévision",
+      "puissance": 100.0,
+      "heures": 4.0,
+      "quantite": 1,
+      "moteur": false
+    },
+    {
+      "nom": "Ordinateur portable",
+      "puissance": 60.0,
+      "heures": 5.0,
+      "quantite": 1,
+      "moteur": false
+    },
+    {
+      "nom": "Ventilateur",
+      "puissance": 50.0,
+      "heures": 8.0,
+      "quantite": 2,
+      "moteur": true
+    }
+  ]
+}
